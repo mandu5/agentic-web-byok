@@ -1,0 +1,13 @@
+{
+  "name": "agentic-web-byok",
+  "version": "0.1.0",
+  "description": "Bring-your-own-key model router for browser agent runtimes: the visitor's key goes from the browser straight to the provider they chose.",
+  "type": "module",
+  "license": "MIT",
+  "main": "byok-router.js",
+  "exports": "./byok-router.js",
+  "files": ["byok-router.js"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/" },
+  "keywords": ["agentic-web", "byok", "openai-compatible", "browser", "llm"]
+}
